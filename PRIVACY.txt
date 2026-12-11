@@ -1,0 +1,46 @@
+FEATHER UTILITY - PRIVACY NOTICE
+
+Short version: Feather Utility works entirely on your PC. It sends nothing to us or anyone else.
+
+WHAT LEAVES YOUR PC
+- Nothing. There is no telemetry, no analytics, no crash reporting, no update check and no account.
+- The only network traffic the app makes itself is a ping to your own router (your local default gateway)
+  when you use the network latency feature, to measure delay on your home network. It does not reach the
+  internet.
+
+WHAT IS STORED ON YOUR PC (in %LOCALAPPDATA%\FeatherUtility)
+- settings.json - your Feather settings.
+- change-journal.json - a record of settings Feather changed, with the original values, so they can be undone.
+- vault.dat - your password vault, encrypted. Feather cannot read it without your master password.
+- license.feather - your Pro licence, if you have one (the name and dates in it).
+- latest-results.json - a summary of your last checks for the Home page (counts and verdicts only, no file
+  names or paths).
+- logs\ - diagnostic logs. They never contain passwords or vault contents.
+- Registry backups made before registry repairs or app leftover cleanup.
+
+STABILITY REPORT EXPORT
+If you export a stability report, Feather saves it only where you choose. Your Windows user name, user
+folders and PC name are replaced with placeholders first. Nothing is uploaded.
+
+ACTIVATING PRO
+"Activate in Feather" on the website hands your licence file to the app through a feather:// link on your
+PC. The app checks the licence offline and asks before installing it. It does not contact the website.
+
+BROWSER EXTENSION
+The Feather Vault extension talks only to Feather on the same PC. It reads the address of the tab you
+click it on, so it can offer logins saved for that site. It has no access to other tabs or sites, makes no
+network requests and stores nothing.
+
+WHAT FEATHER READS
+To do its job Feather reads system information on your PC, such as hardware sensors, disk health, installed
+apps, startup items, drivers and Windows event logs. This stays on your PC.
+
+REMOVING YOUR DATA
+Uninstalling Feather keeps the folder above so your vault is not lost. Delete
+%LOCALAPPDATA%\FeatherUtility to remove everything.
+
+CHILDREN
+Feather does not collect personal information from anyone, of any age.
+
+QUESTIONS
+Contact the publisher through the page you downloaded Feather from.

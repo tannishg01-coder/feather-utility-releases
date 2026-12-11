@@ -1,0 +1,51 @@
+FEATHER UTILITY - END USER LICENCE AGREEMENT
+
+Please read this before installing. By installing or using Feather Utility ("the Software") you agree to
+these terms. If you do not agree, do not install it.
+
+1. LICENCE
+The publisher of Feather Utility ("we", "us") grants you a personal, non-exclusive, non-transferable
+licence to install and use the Software on computers you own or control.
+- Free features may be used without a licence key.
+- Pro features require a valid Pro licence. A Pro licence is for the person or organisation named in it.
+
+2. WHAT YOU MAY NOT DO
+- Remove or bypass the licence checks, or share Pro licence files with others.
+- Reverse engineer, decompile or modify the Software, except where the law says you may.
+- Rent, resell or redistribute the Software without our written permission.
+
+3. CHANGES TO YOUR SYSTEM
+The Software can change Windows settings, the registry, startup items, services, policies and files,
+can close file handles held by other programs, and can read your disk directly to recover deleted files.
+- Most changes are tried first and undone automatically unless you keep them, and every change is
+  recorded so it can be undone later. High-impact actions ask you to confirm first.
+- Even so, changes to a system can have effects no tool can predict. Back up important data and create
+  a restore point before using maintenance, repair, registry, unlocking or recovery features.
+- You are responsible for the actions you choose to run.
+
+4. PASSWORD VAULT
+The vault is protected by your master password and Windows data protection. We never receive your master
+password, your recovery key or your vault. If you lose both your master password and your recovery key,
+nobody - including us - can open the vault.
+
+5. PRIVACY
+The Software does not send telemetry and does not connect to the internet. See PRIVACY.txt.
+
+6. NO WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. We do not promise that the
+Software is error-free or that it will recover any particular file.
+
+7. LIMITATION OF LIABILITY
+TO THE EXTENT THE LAW ALLOWS, WE ARE NOT LIABLE FOR ANY LOSS OF DATA, LOSS OF PROFITS, OR INDIRECT,
+INCIDENTAL OR CONSEQUENTIAL DAMAGES ARISING FROM USE OF THE SOFTWARE. Our total liability is limited to
+the amount you paid for the Software in the 12 months before the claim. Nothing in this agreement limits
+rights you have under consumer law that cannot be limited.
+
+8. ENDING THE LICENCE
+This licence ends automatically if you break these terms. When it ends, uninstall the Software.
+Uninstalling keeps your own data (vault, licence, settings) in %LOCALAPPDATA%\FeatherUtility; delete that
+folder yourself if you want it gone.
+
+9. THIRD-PARTY COMPONENTS
+The Software includes the Microsoft .NET runtime, licensed under the MIT licence.
